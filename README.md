@@ -6,7 +6,141 @@ Roll with dice from the other worlds of Dungeons & Dragons in Foundry VTT. There
 
 > **For personal use only.** You're welcome to install the module and roll its dice in your own games. Please don't copy, reuse, share or republish any of it. Only Foundry Gaming, which makes Foundry VTT, may distribute it. This isn't an open source project, and contributions aren't accepted. See the [LICENSE](LICENSE).
 
-[Installing](#installing) · [Choosing your dice](#choosing-your-dice) · [Settings](#settings) · [Coins](#coins) · [Hidden rolls](#hidden-rolls) · [The dice](#the-dice) · [Sogrom's other dice](#sogroms-other-dice)
+[The dice](#the-dice) · [Installing](#installing) · [Choosing your dice](#choosing-your-dice) · [Settings](#settings) · [Coins](#coins) · [Hidden rolls](#hidden-rolls) · [Sogrom's other dice](#sogroms-other-dice)
+
+## The dice
+
+Every set has a d2, d4, d6, d8, d10, d12, d20, d100, a Fate die (`/roll 1df`) and a coin. These are the d20s, as they look in Foundry. Sets marked 🔆 also glow, and sets marked 🐾 leave a trail.
+
+[Ravenloft: The Horrors Within](#ravenloft-the-horrors-within) · [Curse of Strahd](#curse-of-strahd) · [Mythic Odysseys of Theros](#mythic-odysseys-of-theros) · [The Wild Beyond the Witchlight](#the-wild-beyond-the-witchlight) · [Vecna: Eve of Ruin](#vecna-eve-of-ruin) · [Astral Adventurer's Guide](#astral-adventurers-guide) · [Quests from the Infinite Staircase](#quests-from-the-infinite-staircase) · [Journeys through the Radiant Citadel](#journeys-through-the-radiant-citadel)
+
+### Ravenloft: The Horrors Within
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/mists.webp" width="190" alt="The Mists d20"><br>
+      <b>The Mists 🐾</b><br>Mist closing round bare trees
+    </td>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/carnival.webp" width="190" alt="The Carnival d20"><br>
+      <b>The Carnival</b><br>A big top going round, with chasing lamps
+    </td>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/darkpowers.webp" width="190" alt="The Dark Powers d20"><br>
+      <b>The Dark Powers</b><br>Something in amber, reaching out
+    </td>
+  </tr>
+</table>
+
+### Curse of Strahd
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/castleravenloft.webp" width="190" alt="Castle Ravenloft d20"><br>
+      <b>Castle Ravenloft</b><br>Lightning behind black towers
+    </td>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/wizardofwines.webp" width="190" alt="The Wizard of Wines d20"><br>
+      <b>The Wizard of Wines 🐾</b><br>Ripe grapes, vine leaves and ravens
+    </td>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/bonegrinder.webp" width="190" alt="Old Bonegrinder d20"><br>
+      <b>Old Bonegrinder</b><br>One windmill, turning under a sickly moon
+    </td>
+  </tr>
+</table>
+
+### Mythic Odysseys of Theros
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/nyx.webp" width="190" alt="Nyx d20"><br>
+      <b>Nyx 🔆 🐾</b><br>The stars of the gods' own sky
+    </td>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/akros.webp" width="190" alt="Akros d20"><br>
+      <b>Akros</b><br>Black figures marching round a red clay vase
+    </td>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/returned.webp" width="190" alt="The Returned d20"><br>
+      <b>The Returned</b><br>A gold mask on a dark river
+    </td>
+  </tr>
+</table>
+
+### The Wild Beyond the Witchlight
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/witchlight.webp" width="190" alt="Witchlight d20"><br>
+      <b>Witchlight 🔆</b><br>Bubbles and fey lights at dusk
+    </td>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/prismeer.webp" width="190" alt="Prismeer d20"><br>
+      <b>Prismeer</b><br>A fairy land in splinters, like a kaleidoscope
+    </td>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/jabberwock.webp" width="190" alt="The Jabberwock d20"><br>
+      <b>The Jabberwock 🔆</b><br>Eyes of flame in the tulgey wood
+    </td>
+  </tr>
+</table>
+
+### Vecna: Eve of Ruin
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/eyeandhand.webp" width="190" alt="The Eye and Hand of Vecna d20"><br>
+      <b>The Eye and Hand of Vecna</b><br>Gold knotwork on black, round the Eye and the Hand
+    </td>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/sevenparts.webp" width="190" alt="The Rod of Seven Parts d20"><br>
+      <b>The Rod of Seven Parts</b><br>Green crystal, with two slate bands that cross
+    </td>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/kas.webp" width="190" alt="Kas the Betrayer d20"><br>
+      <b>Kas the Betrayer</b><br>Black plate and a blown red cloak
+    </td>
+  </tr>
+</table>
+
+### Astral Adventurer's Guide
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/astralsea.webp" width="190" alt="The Astral Sea d20"><br>
+      <b>The Astral Sea</b><br>Ships and colour pools in the Silver Void
+    </td>
+  </tr>
+</table>
+
+### Quests from the Infinite Staircase
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/staircase.webp" width="190" alt="The Infinite Staircase d20"><br>
+      <b>The Infinite Staircase</b><br>Impossible steps, and doors to everywhere
+    </td>
+  </tr>
+</table>
+
+### Journeys through the Radiant Citadel
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/radiantcitadel.webp" width="190" alt="The Radiant Citadel d20"><br>
+      <b>The Radiant Citadel 🔆</b><br>The Auroral Diamond, changing with its mood
+    </td>
+  </tr>
+</table>
 
 ## Installing
 
@@ -47,140 +181,6 @@ Flip a coin with `/roll 1dc`. It's gold in every set, with the set's own emblem 
 ## Hidden rolls
 
 Each set has its own ghost dice, with "?" on every side, so a hidden roll doesn't give its result away. They don't move, glow or leave a trail. Turn on **Show Ghost dice for hidden rolls** in Dice So Nice's settings.
-
-## The dice
-
-Every set has a d2, d4, d6, d8, d10, d12, d20, d100, a Fate die (`/roll 1df`) and a coin. Sets marked 🔆 also glow, and sets marked 🐾 leave a trail.
-
-[Ravenloft: The Horrors Within](#ravenloft-the-horrors-within) · [Curse of Strahd](#curse-of-strahd) · [Mythic Odysseys of Theros](#mythic-odysseys-of-theros) · [The Wild Beyond the Witchlight](#the-wild-beyond-the-witchlight) · [Vecna: Eve of Ruin](#vecna-eve-of-ruin) · [Astral Adventurer's Guide](#astral-adventurers-guide) · [Quests from the Infinite Staircase](#quests-from-the-infinite-staircase) · [Journeys through the Radiant Citadel](#journeys-through-the-radiant-citadel)
-
-### Ravenloft: The Horrors Within
-
-<table>
-  <tr>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/mists/picture.webp" width="128" alt="The Mists d20"><br>
-      <b>The Mists 🐾</b><br>Mist closing round bare trees
-    </td>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/carnival/picture.webp" width="128" alt="The Carnival d20"><br>
-      <b>The Carnival</b><br>A big top going round, with chasing lamps
-    </td>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/darkpowers/picture.webp" width="128" alt="The Dark Powers d20"><br>
-      <b>The Dark Powers</b><br>Something in amber, reaching out
-    </td>
-  </tr>
-</table>
-
-### Curse of Strahd
-
-<table>
-  <tr>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/castleravenloft/picture.webp" width="128" alt="Castle Ravenloft d20"><br>
-      <b>Castle Ravenloft</b><br>Lightning behind black towers
-    </td>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/wizardofwines/picture.webp" width="128" alt="The Wizard of Wines d20"><br>
-      <b>The Wizard of Wines 🐾</b><br>Ripe grapes, vine leaves and ravens
-    </td>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/bonegrinder/picture.webp" width="128" alt="Old Bonegrinder d20"><br>
-      <b>Old Bonegrinder</b><br>One windmill, turning under a sickly moon
-    </td>
-  </tr>
-</table>
-
-### Mythic Odysseys of Theros
-
-<table>
-  <tr>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/nyx/picture.webp" width="128" alt="Nyx d20"><br>
-      <b>Nyx 🔆 🐾</b><br>The stars of the gods' own sky
-    </td>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/akros/picture.webp" width="128" alt="Akros d20"><br>
-      <b>Akros</b><br>Black figures marching round a red clay vase
-    </td>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/returned/picture.webp" width="128" alt="The Returned d20"><br>
-      <b>The Returned</b><br>A gold mask on a dark river
-    </td>
-  </tr>
-</table>
-
-### The Wild Beyond the Witchlight
-
-<table>
-  <tr>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/witchlight/picture.webp" width="128" alt="Witchlight d20"><br>
-      <b>Witchlight 🔆</b><br>Bubbles and fey lights at dusk
-    </td>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/prismeer/picture.webp" width="128" alt="Prismeer d20"><br>
-      <b>Prismeer</b><br>A fairy land in splinters, like a kaleidoscope
-    </td>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/jabberwock/picture.webp" width="128" alt="The Jabberwock d20"><br>
-      <b>The Jabberwock 🔆</b><br>Eyes of flame in the tulgey wood
-    </td>
-  </tr>
-</table>
-
-### Vecna: Eve of Ruin
-
-<table>
-  <tr>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/eyeandhand/picture.webp" width="128" alt="The Eye and Hand of Vecna d20"><br>
-      <b>The Eye and Hand of Vecna</b><br>Gold knotwork on black, round the Eye and the Hand
-    </td>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/sevenparts/picture.webp" width="128" alt="The Rod of Seven Parts d20"><br>
-      <b>The Rod of Seven Parts</b><br>Green crystal, with two slate bands that cross
-    </td>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/kas/picture.webp" width="128" alt="Kas the Betrayer d20"><br>
-      <b>Kas the Betrayer</b><br>Black plate and a blown red cloak
-    </td>
-  </tr>
-</table>
-
-### Astral Adventurer's Guide
-
-<table>
-  <tr>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/astralsea/picture.webp" width="128" alt="The Astral Sea d20"><br>
-      <b>The Astral Sea</b><br>Ships and colour pools in the Silver Void
-    </td>
-  </tr>
-</table>
-
-### Quests from the Infinite Staircase
-
-<table>
-  <tr>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/staircase/picture.webp" width="128" alt="The Infinite Staircase d20"><br>
-      <b>The Infinite Staircase</b><br>Impossible steps, and doors to everywhere
-    </td>
-  </tr>
-</table>
-
-### Journeys through the Radiant Citadel
-
-<table>
-  <tr>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/radiantcitadel/picture.webp" width="128" alt="The Radiant Citadel d20"><br>
-      <b>The Radiant Citadel 🔆</b><br>The Auroral Diamond, changing with its mood
-    </td>
-  </tr>
-</table>
 
 ## Sogrom's other dice
 
