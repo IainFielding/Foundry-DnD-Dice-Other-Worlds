@@ -1,0 +1,174 @@
+{
+ "dice": {
+  "d10": {
+   "cell": 480,
+   "column": 1,
+   "row": 2,
+   "middle": [
+    240,
+    318
+   ],
+   "across": 208,
+   "big": 1.0103
+  },
+  "d100": {
+   "cell": 480,
+   "column": 1,
+   "row": 2,
+   "middle": [
+    240,
+    318
+   ],
+   "across": 208,
+   "big": 1.0
+  },
+  "d12": {
+   "cell": 480,
+   "column": 3,
+   "row": 2,
+   "middle": [
+    239,
+    263
+   ],
+   "across": 291,
+   "big": 1.3541
+  },
+  "d2": {
+   "cell": 768,
+   "column": 1,
+   "row": 0,
+   "middle": [
+    383,
+    383
+   ],
+   "across": 548,
+   "big": 2.1119
+  },
+  "d20": {
+   "cell": 400,
+   "column": 4,
+   "row": 3,
+   "middle": [
+    199,
+    255
+   ],
+   "across": 181,
+   "big": 1.0529
+  },
+  "d6": {
+   "cell": 512,
+   "column": 2,
+   "row": 1,
+   "middle": [
+    255,
+    255
+   ],
+   "across": 353,
+   "big": 1.5741
+  },
+  "d8": {
+   "cell": 480,
+   "column": 3,
+   "row": 1,
+   "middle": [
+    239,
+    306
+   ],
+   "across": 213,
+   "big": 1.1534
+  }
+ },
+ "letters": {
+  "mists": [
+   255,
+   255,
+   255
+  ],
+  "carnival": [
+   255,
+   244,
+   212
+  ],
+  "darkpowers": [
+   255,
+   244,
+   208
+  ],
+  "castleravenloft": [
+   244,
+   244,
+   255
+  ],
+  "wizardofwines": [
+   255,
+   246,
+   224
+  ],
+  "bonegrinder": [
+   255,
+   252,
+   224
+  ],
+  "nyx": [
+   255,
+   255,
+   255
+  ],
+  "akros": [
+   255,
+   240,
+   212
+  ],
+  "returned": [
+   255,
+   248,
+   228
+  ],
+  "eyeandhand": [
+   255,
+   248,
+   228
+  ],
+  "sevenparts": [
+   244,
+   255,
+   248
+  ],
+  "kas": [
+   255,
+   244,
+   224
+  ],
+  "witchlight": [
+   255,
+   252,
+   240
+  ],
+  "prismeer": [
+   255,
+   255,
+   255
+  ],
+  "jabberwock": [
+   255,
+   248,
+   208
+  ],
+  "astralsea": [
+   255,
+   255,
+   255
+  ],
+  "staircase": [
+   255,
+   246,
+   220
+  ],
+  "radiantcitadel": [
+   255,
+   255,
+   255
+  ]
+ },
+ "carved": []
+}
