@@ -13,7 +13,6 @@
  * - `dull`     that slime has no spots of wet shine on it
  * - `kinds`    what's different for each of the set's kinds, by number, such as { 1: { colours: [...] } }, or null for none
  * - `also`     something else now and then, with how often
- * - `off`      that it only leaves one if a player turns it on
  */
 export const TRAILS = {
   wizardofwines: { kind: "slime", colours: ["6c0c34", "b02858"], size: 1.0, every: 0.32, life: 5, strong: 0.85, spread: 0.2 },
